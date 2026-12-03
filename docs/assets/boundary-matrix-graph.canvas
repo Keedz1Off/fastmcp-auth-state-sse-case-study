@@ -1,0 +1,236 @@
+{
+  "nodes": [
+    {
+      "id": "index",
+      "type": "text",
+      "x": 875,
+      "y": 168,
+      "width": 280,
+      "height": 100,
+      "text": "# FastMCP\nSource snapshot `96b8c5162703dcc3e8903469e1412cdcc2f5fb53`"
+    },
+    {
+      "id": "group-AUTH",
+      "type": "text",
+      "x": 540,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "1",
+      "text": "## AUTH\n2 matrix rows"
+    },
+    {
+      "id": "case-FM-DENIAL",
+      "type": "text",
+      "x": 135,
+      "y": 415.0,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### FM-DENIAL\nRevoked client -> protected tool\n\nA revoked credential must not re-enter the tool body.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-OBS-03",
+      "type": "text",
+      "x": 135,
+      "y": 540.0,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### OBS-03\nPublic OAuth client -> revocation endpoint\n\nThe selected supported public-client revocation flow should be accepted.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-OAUTH-STORAGE",
+      "type": "text",
+      "x": 1170,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "2",
+      "text": "## OAUTH-STORAGE\n2 matrix rows"
+    },
+    {
+      "id": "case-OBS-01",
+      "type": "text",
+      "x": 1530,
+      "y": 415.0,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### OBS-01\nShared OAuth contexts -> token storage\n\nIf a deployment requires serialized refresh, sharing storage must not be mistaken for a shared live lock.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-OBS-02",
+      "type": "text",
+      "x": 1530,
+      "y": 540.0,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### OBS-02\nToken pair -> expiry persistence\n\nIf atomic state is required, an interrupted save must not mix token generations.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-OS-ISOLATION",
+      "type": "text",
+      "x": 540,
+      "y": 980.0,
+      "width": 300,
+      "height": 125,
+      "color": "3",
+      "text": "## OS-ISOLATION\n1 matrix rows"
+    },
+    {
+      "id": "case-OBS-04",
+      "type": "text",
+      "x": 135,
+      "y": 1015.0,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### OBS-04\nOS identity -> token cache\n\nThe chosen owner-only deployment policy should exclude additional OS identities.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-SSE",
+      "type": "text",
+      "x": 1170,
+      "y": 980.0,
+      "width": 300,
+      "height": 125,
+      "color": "4",
+      "text": "## SSE\n4 matrix rows"
+    },
+    {
+      "id": "case-FM-ERROR",
+      "type": "text",
+      "x": 1530,
+      "y": 827.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### FM-ERROR\nHTTP POST writer -> waiting RPC\n\nA rejected request should promptly notify its waiting RPC.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-FM-DEADLINE",
+      "type": "text",
+      "x": 1530,
+      "y": 952.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### FM-DEADLINE\nRequest lifetime -> explicit RPC deadline\n\nAn explicit deadline should bound the response wait.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-FM-RECOVERY",
+      "type": "text",
+      "x": 1530,
+      "y": 1077.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### FM-RECOVERY\nReauthorized client -> existing connection\n\nThe selected follow-up should work after normal reauthorization.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-FM-LIVENESS",
+      "type": "text",
+      "x": 1530,
+      "y": 1202.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### FM-LIVENESS\nOne pending call -> unrelated client / event loop\n\nOne pending operation should not block the selected independent work.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "index-group-AUTH",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-AUTH",
+      "toSide": "top"
+    },
+    {
+      "id": "group-AUTH-case-FM-DENIAL",
+      "fromNode": "group-AUTH",
+      "fromSide": "left",
+      "toNode": "case-FM-DENIAL",
+      "toSide": "left"
+    },
+    {
+      "id": "group-AUTH-case-OBS-03",
+      "fromNode": "group-AUTH",
+      "fromSide": "left",
+      "toNode": "case-OBS-03",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-OAUTH-STORAGE",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-OAUTH-STORAGE",
+      "toSide": "top"
+    },
+    {
+      "id": "group-OAUTH-STORAGE-case-OBS-01",
+      "fromNode": "group-OAUTH-STORAGE",
+      "fromSide": "right",
+      "toNode": "case-OBS-01",
+      "toSide": "left"
+    },
+    {
+      "id": "group-OAUTH-STORAGE-case-OBS-02",
+      "fromNode": "group-OAUTH-STORAGE",
+      "fromSide": "right",
+      "toNode": "case-OBS-02",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-OS-ISOLATION",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-OS-ISOLATION",
+      "toSide": "top"
+    },
+    {
+      "id": "group-OS-ISOLATION-case-OBS-04",
+      "fromNode": "group-OS-ISOLATION",
+      "fromSide": "left",
+      "toNode": "case-OBS-04",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-SSE",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-SSE",
+      "toSide": "top"
+    },
+    {
+      "id": "group-SSE-case-FM-ERROR",
+      "fromNode": "group-SSE",
+      "fromSide": "right",
+      "toNode": "case-FM-ERROR",
+      "toSide": "left"
+    },
+    {
+      "id": "group-SSE-case-FM-DEADLINE",
+      "fromNode": "group-SSE",
+      "fromSide": "right",
+      "toNode": "case-FM-DEADLINE",
+      "toSide": "left"
+    },
+    {
+      "id": "group-SSE-case-FM-RECOVERY",
+      "fromNode": "group-SSE",
+      "fromSide": "right",
+      "toNode": "case-FM-RECOVERY",
+      "toSide": "left"
+    },
+    {
+      "id": "group-SSE-case-FM-LIVENESS",
+      "fromNode": "group-SSE",
+      "fromSide": "right",
+      "toNode": "case-FM-LIVENESS",
+      "toSide": "left"
+    }
+  ]
+}

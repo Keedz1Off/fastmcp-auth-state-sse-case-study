@@ -22,11 +22,15 @@ FastMCP connects applications to MCP tools. We tested a protected call over an o
 
 ## Boundary graph
 
-![FastMCP boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-Large nodes represent the four matrices, and small nodes represent their nine recorded scenarios. Colors distinguish matrix groups; gray links connect related checks. Use the [boundary index](matrices/boundaries.json) to read each scenario's status, evidence and limits.
+The graph organizes 9 matrix rows into 4 groups. Colors identify groups, not outcomes. Gray connections show index membership.
 
-Graph layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
+Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 

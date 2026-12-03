@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1500" viewBox="0 0 2100 1500" role="img" aria-labelledby="title desc">
+<title id="title">Boundary matrix graph</title>
+<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
+<rect width="100%" height="100%" fill="#0e1726"/>
+<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FastMCP / Boundary graph</text>
+<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 groups  /  9 matrix rows  /  source 96b8c51627</text>
+<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
+<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
+<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 817.5 629.0 690 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 629.0 1320 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 690 507.5 Q 345.0 476.25 110 445.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 690 507.5 Q 345.0 538.75 110 570.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 476.25 1505 445.0" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 538.75 1505 570.0" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 690 1045.0 Q 345.0 1045.0 110 1045.0" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 951.25 1505 857.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 1013.75 1505 982.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 1076.25 1505 1107.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 1138.75 1505 1232.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">AUTH</text>
+<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
+<circle cx="110" cy="445.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="445.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="417.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-DENIAL</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="449.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Revoked client -&gt; protected tool</text>
+</a>
+<circle cx="110" cy="570.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="570.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="542.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-03</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="574.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Public OAuth client -&gt; revocation endpoint</text>
+</a>
+<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OAUTH-STORAGE</text>
+<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
+<circle cx="1505" cy="445.0" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="445.0" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="417.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-01</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="449.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Shared OAuth contexts -&gt; token storage</text>
+</a>
+<circle cx="1505" cy="570.0" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="570.0" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="542.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-02</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="574.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Token pair -&gt; expiry persistence</text>
+</a>
+<circle cx="690" cy="1045.0" r="30" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="690" cy="1045.0" r="9" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<text x="690" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OS-ISOLATION</text>
+<text x="690" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="110" cy="1045.0" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="1045.0" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="1017.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-04</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="136" y="1049.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">OS identity -&gt; token cache</text>
+</a>
+<circle cx="1320" cy="1045.0" r="30" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1320" cy="1045.0" r="9" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<text x="1320" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SSE</text>
+<text x="1320" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 checks</text>
+<circle cx="1505" cy="857.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="857.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="829.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-ERROR</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="861.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">HTTP POST writer -&gt; waiting RPC</text>
+</a>
+<circle cx="1505" cy="982.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="982.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-DEADLINE</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Request lifetime -&gt; explicit RPC deadline</text>
+</a>
+<circle cx="1505" cy="1107.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="1107.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="1079.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-RECOVERY</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="1111.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Reauthorized client -&gt; existing connection</text>
+</a>
+<circle cx="1505" cy="1232.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="1232.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="1204.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-LIVENESS</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
+<text x="1531" y="1236.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">One pending call -&gt; unrelated client / event loop</text>
+</a>
+<path d="M 70 1347 Q 1050.0 1347.0 2030 1347" fill="none" stroke="#526681" stroke-width="1"/>
+<text x="73" y="1365" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
+<text x="73" y="1402" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.</text>
+</svg>
