@@ -13,11 +13,20 @@ FastMCP connects applications to MCP tools. We tested a protected call over an o
 
 | Open | What you will find |
 | --- | --- |
+| [Boundary graph](#boundary-graph) | Explore the four matrices and their nine recorded scenarios. |
 | [Flow](#flow) | See where the server denies the call and where the caller waits. |
 | [Testing pipeline](#testing-pipeline) | Trace the rule, the original observation and the evidence checks included here. |
 | [Boundary index](matrices/boundaries.json) | Choose an authorization, transport, storage or deployment check. |
 | [Recorded SDK comparison](evidence/pr3278-verification.json) | Read the baseline and proposed-fix outcomes side by side. |
 | [GitHub Actions](#github-actions) | Run the evidence checks and open the resulting log. |
+
+## Boundary graph
+
+![FastMCP boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+Large nodes represent the four matrices, and small nodes represent their nine recorded scenarios. Colors distinguish matrix groups; gray links connect related checks. Use the [boundary index](matrices/boundaries.json) to read each scenario's status, evidence and limits.
+
+Graph layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 
@@ -130,3 +139,4 @@ Read the summary and flow, then choose a JSON matrix above. Expand **Technical d
 FastMCP 4359485; selected MCP SDK environments and PR #3278 base/head. Independent, AI-assisted work. [File inventory](package-manifest.json).
 
 </details>
+
