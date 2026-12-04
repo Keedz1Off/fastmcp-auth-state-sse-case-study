@@ -1,5 +1,9 @@
 # FastMCP: server rejected a call, client kept waiting
 
+<!-- matrixbound-navigation -->
+**[Начать с объяснения](GUIDE.md)** · [Читать матрицы без большого JSON](MATRICES.md) · [Основной метод MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Контекст для ИИ](AI_CONTEXT.md)
+<!-- /matrixbound-navigation -->
+
 **Status:** client/dependency error-handling bug; no authorization bypass demonstrated.
 
 FastMCP connects applications to MCP tools. We tested a protected call over an open legacy SSE connection after its token was revoked.

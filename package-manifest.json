@@ -10,28 +10,28 @@
       "sha256": "3dbddbf3e04b85cf7ccd1bec525fe78152ddbc27a62fca862d22096bbfce57ae"
     },
     "matrices/AUTH.json": {
-      "bytes": 2908,
-      "sha256": "b6b2eaffbb8508d8c0c58b977fc2d4259c83178bd846a9e6dd6619da7124bbb2"
+      "bytes": 2855,
+      "sha256": "98f5b26eeb5c47bdc69568cb6a87f3c8d2fae5b1434737275dad0a079ce77a70"
     },
     "matrices/boundaries.json": {
       "bytes": 9305,
       "sha256": "958cfbbaa27a684271bfcd571f4b4b0e5bf8c2fec75d777b74f2dcfc22750d01"
     },
     "matrices/OAUTH-STORAGE.json": {
-      "bytes": 3079,
-      "sha256": "53dfd7519241e51f86df692a1d1f040414a8788c6bcf65b155de907a7b31f078"
+      "bytes": 3025,
+      "sha256": "74870eb9afac89ae8eab0ed76d88d7828b38cb458310b380011d4f225f0b59c5"
     },
     "matrices/OS-ISOLATION.json": {
-      "bytes": 1924,
-      "sha256": "3cfe122f2fb91476f952395b071317517a96384dcae3730f71fe5fdf020083ea"
+      "bytes": 1889,
+      "sha256": "ecb1ab8f76513b713683d9a529c38116c7a9a106dbdbaf765b481cb3b4c8685b"
     },
     "matrices/SSE.json": {
-      "bytes": 4756,
-      "sha256": "741e314fb1fc18034327dbdcc3911460962ed777e1dada7dc9858c43354102b7"
+      "bytes": 4671,
+      "sha256": "ad7bb555e762c9e40ae7515c9cb543f0459d1f90bc49f7df4c1f75376f29d34b"
     },
     "README.md": {
-      "bytes": 8204,
-      "sha256": "467dd2f012dd83e2b10cfc09e93cf47413d4a2804af1eaa950d346bcc4bc73ab"
+      "bytes": 8538,
+      "sha256": "ab2d0a6ad22782d5f0329b5cefafb17dee7d1494ed9faa05dd4231852f5e4275"
     },
     "tests/test_recorded_evidence.py": {
       "bytes": 1794,
@@ -56,7 +56,32 @@
     "docs/assets/boundary-matrix-graph.zip": {
       "bytes": 102042,
       "sha256": "21664419ac58a0c6f0645f19a8517d443233dffd7d2accb7e76cd405d9c4791e"
+    },
+    "GUIDE.md": {
+      "bytes": 4360,
+      "sha256": "c8a52a764fcfcc7cde71613cc1f1f6f12ab9807eda828d35aef770cb04c592f2"
+    },
+    "MATRICES.md": {
+      "bytes": 13398,
+      "sha256": "abeaa5fae1c08c5b67090dec2dcadb65033430e4ea0ffa6a02173400cb1707ce"
+    },
+    "AI_CONTEXT.md": {
+      "bytes": 1287,
+      "sha256": "f5606086c519ff55583f965c9beac7695fac2a83a9b83a519378a9145a453199"
+    },
+    "AGENTS.md": {
+      "bytes": 587,
+      "sha256": "06a79a5e038721989842c8230afa6f485e36c54354761d342af5c5c071695766"
+    },
+    "scripts/render_matrix_view.py": {
+      "bytes": 7497,
+      "sha256": "b6ff5ed67501354482d1bae593e4f7cce17add94e2ff8bdd79f23b1618f89bd0"
+    },
+    ".github/workflows/checks.yml": {
+      "bytes": 2812,
+      "sha256": "0441db8063d831a1ec54d00834904bd96735b1ba866afd322cc4d22e2470b02b"
     }
   },
-  "boundary_index": "matrices/boundaries.json"
+  "boundary_index": "matrices/boundaries.json",
+  "documentation_updated": "2026-12-04"
 }
