@@ -1,113 +1,184 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1500" viewBox="0 0 2100 1500" role="img" aria-labelledby="title desc">
-<title id="title">Boundary matrix graph</title>
-<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
-<rect width="100%" height="100%" fill="#0e1726"/>
-<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FastMCP / Boundary graph</text>
-<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 groups  /  9 matrix rows  /  source 96b8c51627</text>
-<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
-<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
-<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 1015 213 Q 817.5 629.0 690 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 1015 213 Q 1202.5 629.0 1320 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 690 507.5 Q 345.0 476.25 110 445.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
-<path d="M 690 507.5 Q 345.0 538.75 110 570.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
-<path d="M 1320 507.5 Q 1467.5 476.25 1505 445.0" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 507.5 Q 1467.5 538.75 1505 570.0" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 690 1045.0 Q 345.0 1045.0 110 1045.0" fill="none" stroke="#f0bc78" stroke-width="1"/>
-<path d="M 1320 1045.0 Q 1467.5 951.25 1505 857.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
-<path d="M 1320 1045.0 Q 1467.5 1013.75 1505 982.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
-<path d="M 1320 1045.0 Q 1467.5 1076.25 1505 1107.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
-<path d="M 1320 1045.0 Q 1467.5 1138.75 1505 1232.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
-<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">AUTH</text>
-<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
-<circle cx="110" cy="445.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="110" cy="445.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="417.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-DENIAL</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="449.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Revoked client -&gt; protected tool</text>
-</a>
-<circle cx="110" cy="570.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="110" cy="570.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="542.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-03</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="574.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Public OAuth client -&gt; revocation endpoint</text>
-</a>
-<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OAUTH-STORAGE</text>
-<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
-<circle cx="1505" cy="445.0" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="445.0" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="417.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-01</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="449.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Shared OAuth contexts -&gt; token storage</text>
-</a>
-<circle cx="1505" cy="570.0" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="570.0" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="542.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-02</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="574.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Token pair -&gt; expiry persistence</text>
-</a>
-<circle cx="690" cy="1045.0" r="30" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
-<circle cx="690" cy="1045.0" r="9" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
-<text x="690" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OS-ISOLATION</text>
-<text x="690" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
-<circle cx="110" cy="1045.0" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
-<circle cx="110" cy="1045.0" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="1017.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">OBS-04</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="136" y="1049.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">OS identity -&gt; token cache</text>
-</a>
-<circle cx="1320" cy="1045.0" r="30" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
-<circle cx="1320" cy="1045.0" r="9" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
-<text x="1320" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SSE</text>
-<text x="1320" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 checks</text>
-<circle cx="1505" cy="857.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
-<circle cx="1505" cy="857.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="829.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-ERROR</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="861.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">HTTP POST writer -&gt; waiting RPC</text>
-</a>
-<circle cx="1505" cy="982.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
-<circle cx="1505" cy="982.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-DEADLINE</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Request lifetime -&gt; explicit RPC deadline</text>
-</a>
-<circle cx="1505" cy="1107.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
-<circle cx="1505" cy="1107.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="1079.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-RECOVERY</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="1111.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Reauthorized client -&gt; existing connection</text>
-</a>
-<circle cx="1505" cy="1232.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
-<circle cx="1505" cy="1232.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="1204.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FM-LIVENESS</text>
-</a>
-<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json">
-<text x="1531" y="1236.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">One pending call -&gt; unrelated client / event loop</text>
-</a>
-<path d="M 70 1347 Q 1050.0 1347.0 2030 1347" fill="none" stroke="#526681" stroke-width="1"/>
-<text x="73" y="1365" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
-<text x="73" y="1402" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="3080" height="1690" viewBox="0 0 3080 1690" role="img"><title>Boundary rules and normal/negative scenarios</title>
+<rect x="0" y="0" width="3080" height="1690" rx="18" fill="#081321"/>
+<text x="45" y="66" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="38" font-weight="700" fill="#edf4ff">FastMCP / Правила и сценарии</text>
+<text x="45" y="109" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#edf4ff">4 раздела · 9 правил · 18 веток представления (не число выполненных тестов)</text>
+<circle cx="58" cy="149" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="80" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Обычный сценарий</text>
+<circle cx="430" cy="149" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="450" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Отрицательный сценарий</text>
+<text x="950" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#a8bbce">Пунктир = ПЛАН. Результат — отдельная подпись.</text>
+<rect x="40" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTH</text>
+<text x="64" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A revoked credential must not re-enter the tool body.</text>
+<circle cx="96" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-DENIAL</text>
+<text x="66" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">HTTP 401; protected tool not</text>
+<text x="66" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">re-entered.</text>
+<path d="M120 440 L390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый follow-up после переавторизации</text>
+<text x="415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M120 440 L390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Вызов с отозванным токеном</text>
+<text x="415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="1040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTH</text>
+<text x="1064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The selected supported public-client revocation flow should be accepted.</text>
+<circle cx="1096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-03</text>
+<text x="1066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Earlier public-client</text>
+<text x="1066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">revocation without</text>
+<text x="1066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">client_secret returne…</text>
+<path d="M1120 440 L1390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отзыв токена public OAuth-клиента без</text>
+<text x="1415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">client_secret</text>
+<text x="1415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M1120 440 L1390 530" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="530" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отзыв с недействительными данными клиента</text>
+<text x="1415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="2040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OAUTH-STORAGE</text>
+<text x="2064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">If a deployment requires serialized refresh, sharing storage must not be</text>
+<text x="2064" y="321" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">mistaken for a shared live lock.</text>
+<circle cx="2096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-01</text>
+<text x="2066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Separate live OAuth contexts</text>
+<text x="2066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">sharing storage did not</text>
+<text x="2066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">serialize the first collidin…</text>
+<path d="M2120 440 L2390 397" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="2390" cy="397" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="2415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Последовательное обновление токена одним</text>
+<text x="2415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">контекстом</text>
+<text x="2415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M2120 440 L2390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="2415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Одновременное обновление из разных</text>
+<text x="2415" y="590" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">контекстов</text>
+<text x="2415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="40" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OAUTH-STORAGE</text>
+<text x="64" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">If atomic state is required, an interrupted save must not mix token</text>
+<text x="64" y="761" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">generations.</text>
+<circle cx="96" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-02</text>
+<text x="66" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Controlled process exit</text>
+<text x="66" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">between token and expiry</text>
+<text x="66" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">writes left new token pai…</text>
+<path d="M120 880 L390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Полное сохранение пары токенов и срока</text>
+<text x="415" y="897" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">действия</text>
+<text x="415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M120 880 L390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Остановка процесса между двумя записями</text>
+<text x="415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="1040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OS-ISOLATION</text>
+<text x="1064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The chosen owner-only deployment policy should exclude additional OS</text>
+<text x="1064" y="761" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">identities.</text>
+<circle cx="1096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-04</text>
+<text x="1066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Inherited Windows DACL granted</text>
+<text x="1066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">extra modeled SIDs access</text>
+<text x="1066" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">contrary to the selecte…</text>
+<path d="M1120 880 L1390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Доступ владельца к собственному кешу</text>
+<text x="1415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M1120 880 L1390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">АНАЛИЗ</text>
+<text x="1415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Проверка доступа дополнительных OS SID</text>
+<text x="1415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="2040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
+<text x="2064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A rejected request should promptly notify its waiting RPC.</text>
+<circle cx="2096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-ERROR</text>
+<text x="2066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Base/release still pending at</text>
+<text x="2066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">the two-second observation</text>
+<text x="2066" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">bound; tested PR head returne…</text>
+<path d="M2120 880 L2390 837" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2390" cy="837" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="2415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый follow-up после переавторизации</text>
+<text x="2415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M2120 880 L2390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="2415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Сервер отклонил RPC; клиент должен получить</text>
+<text x="2415" y="1030" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">ошибку</text>
+<text x="2415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="40" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
+<text x="64" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">An explicit deadline should bound the response wait.</text>
+<circle cx="96" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-DEADLINE</text>
+<text x="66" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Baseline ended with request</text>
+<text x="66" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">timeout; PR head returned a</text>
+<text x="66" y="1479" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">transport-related erro…</text>
+<path d="M120 1320 L390 1277" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="1277" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый RPC завершается до deadline</text>
+<text x="415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M120 1320 L390 1410" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="390" cy="1410" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отклонённый RPC с deadline 0,5 секунды</text>
+<text x="415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="1040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
+<text x="1064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The selected follow-up should work after normal reauthorization.</text>
+<circle cx="1096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-RECOVERY</text>
+<text x="1066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Tested head follow-up</text>
+<text x="1066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">succeeded; baseline reported</text>
+<text x="1066" y="1479" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Connection closed.</text>
+<path d="M1120 1320 L1390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторный вызов после обычной</text>
+<text x="1415" y="1337" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">переавторизации</text>
+<text x="1415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M1120 1320 L1390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторный вызов без восстановления</text>
+<text x="1415" y="1470" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">полномочий</text>
+<text x="1415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="2040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
+<text x="2064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">One pending operation should not block the selected independent work.</text>
+<circle cx="2096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-LIVENESS</text>
+<text x="2066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Both controls completed in the</text>
+<text x="2066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">bounded fixture.</text>
+<path d="M2120 1320 L2390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="2415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Независимый запрос и heartbeat продолжают</text>
+<text x="2415" y="1337" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">работу</text>
+<text x="2415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M2120 1320 L2390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="2390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="2415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Сбой одного RPC не должен остановить</text>
+<text x="2415" y="1470" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">остальные</text>
+<text x="2415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<text x="45" y="1623" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Зелёный / розовый = тип сценария. Цвет не означает PASS / FAIL. Исторические результаты не запускались заново.</text>
+<text x="45" y="1659" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#a8bbce">Полный текст, источники и ограничения: GRAPH.md · Перемещаемые узлы: Obsidian Canvas.</text>
 </svg>

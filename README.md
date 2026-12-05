@@ -28,7 +28,7 @@ FastMCP connects applications to MCP tools. We tested a protected call over an o
 
 ![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-The graph organizes 9 matrix rows into 4 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
 
 Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
 
@@ -148,3 +148,12 @@ FastMCP 4359485; selected MCP SDK environments and PR #3278 base/head. Independe
 
 </details>
 
+<!-- scenario-graph-guide -->
+## Как читать обновлённый граф
+
+Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
+
+[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
+
+The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
+<!-- /scenario-graph-guide -->

@@ -30,44 +30,44 @@
       "sha256": "ad7bb555e762c9e40ae7515c9cb543f0459d1f90bc49f7df4c1f75376f29d34b"
     },
     "README.md": {
-      "bytes": 8538,
-      "sha256": "ab2d0a6ad22782d5f0329b5cefafb17dee7d1494ed9faa05dd4231852f5e4275"
+      "bytes": 9602,
+      "sha256": "3690ff4214342b50904edd714d2c827fa107978c462f2d56695c8a7020b96e3d"
     },
     "tests/test_recorded_evidence.py": {
       "bytes": 1794,
       "sha256": "bd713d2cdef9692158a39d063c560edea53a8033e5316a85554109897c38a2a4"
     },
     "docs/assets/boundary-matrix-graph.png": {
-      "bytes": 108429,
-      "sha256": "8be89f25b9a3d4f7a1b165ee9fdd331625ce175726a76499cab97f53cb2ca34e"
+      "bytes": 254055,
+      "sha256": "78ff7a8f8023f483db0a644d397c749819df61794075602a99de993bcda6060a"
     },
     "docs/assets/boundary-matrix-graph.canvas": {
-      "bytes": 7547,
-      "sha256": "28f24c37ff29f08a23ddcdbd161acbe323c0d21f2162141ff2a5061de863b17f"
+      "bytes": 25420,
+      "sha256": "6b91285ee97472454195face8045c9b6f668652bffdcef323e4647bdd84a8de5"
     },
     "docs/assets/boundary-matrix-graph.json": {
-      "bytes": 15234,
-      "sha256": "3b3ba673151933f155309249c84e2572fc592be2a361b5880c95ef5dc8e08fb3"
+      "bytes": 33071,
+      "sha256": "9c25cf14a21f384d07e855dae88fbbfb75ae63063ca904fca74bc63a7c0f919f"
     },
     "docs/assets/boundary-matrix-graph.svg": {
-      "bytes": 14824,
-      "sha256": "35e88ac418be00ba18db734d5f63e4180d02ee8e31b99381f05629ae6527226a"
+      "bytes": 26220,
+      "sha256": "d648e6805776e5179e8903fbc65e112b07f0a13504eedfac13e436a7426fc691"
     },
     "docs/assets/boundary-matrix-graph.zip": {
-      "bytes": 102042,
-      "sha256": "21664419ac58a0c6f0645f19a8517d443233dffd7d2accb7e76cd405d9c4791e"
+      "bytes": 244669,
+      "sha256": "0c6a85b051a03562905083ad353be85b4cef5708328e5a77daea1ee41a4d47f5"
     },
     "GUIDE.md": {
-      "bytes": 4360,
-      "sha256": "c8a52a764fcfcc7cde71613cc1f1f6f12ab9807eda828d35aef770cb04c592f2"
+      "bytes": 4442,
+      "sha256": "3bba238b1e5ba16751344d2268cbd9f59648eadae110189b6eb938c43172761c"
     },
     "MATRICES.md": {
       "bytes": 13398,
       "sha256": "abeaa5fae1c08c5b67090dec2dcadb65033430e4ea0ffa6a02173400cb1707ce"
     },
     "AI_CONTEXT.md": {
-      "bytes": 1287,
-      "sha256": "f5606086c519ff55583f965c9beac7695fac2a83a9b83a519378a9145a453199"
+      "bytes": 1497,
+      "sha256": "31034abf3b718dfdd902dd30a1eef43651bd4c6374c1413fdfc3ab39af248cd4"
     },
     "AGENTS.md": {
       "bytes": 587,
@@ -80,6 +80,18 @@
     ".github/workflows/checks.yml": {
       "bytes": 2812,
       "sha256": "0441db8063d831a1ec54d00834904bd96735b1ba866afd322cc4d22e2470b02b"
+    },
+    "docs/graph-scenarios.json": {
+      "bytes": 32935,
+      "sha256": "3bbf89b9508fbe9c4681ab8a6735c0565131ad81dce56ed79f874609c272dcd7"
+    },
+    "GRAPH.md": {
+      "bytes": 22328,
+      "sha256": "77012eda107f2387dd11336645cd0992c3cb300f49bd9bb2d60bf65c11468d5c"
+    },
+    "scripts/render_boundary_graph.py": {
+      "bytes": 16965,
+      "sha256": "371cb36188be53f9dda2f065cea1bfb1d90c34fb1f1fd8f044032c2aca243b36"
     }
   },
   "boundary_index": "matrices/boundaries.json",

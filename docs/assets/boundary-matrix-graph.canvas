@@ -1,236 +1,474 @@
 {
   "nodes": [
     {
-      "id": "index",
+      "id": "ba29297b6c4f8486",
       "type": "text",
-      "x": 875,
-      "y": 168,
-      "width": 280,
-      "height": 100,
-      "text": "# FastMCP\nSource snapshot `96b8c5162703dcc3e8903469e1412cdcc2f5fb53`"
+      "x": 0,
+      "y": -390,
+      "width": 1680,
+      "height": 320,
+      "text": "# FastMCP\n\nРаздел → правило → сценарии.\n\n🟢 Обычный сценарий: допустимое действие или штатная работа.\n🩷 Отрицательный: запрещённый ввод, конфликт, отказ или прерывание.\nЦвет — ТИП сценария. Результат и вид подтверждения указаны текстом.\nПЛАН — сценарий предложен, но запуск не подтверждён. ТЕСТ В КОДЕ — наличие теста, не новый запуск.\nКарточки можно двигать; линии показывают принадлежность, а не порядок исполнения."
     },
     {
-      "id": "group-AUTH",
+      "id": "6ddc762ffa0fab15",
       "type": "text",
-      "x": 540,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "1",
-      "text": "## AUTH\n2 matrix rows"
+      "x": 20,
+      "y": 180,
+      "width": 510,
+      "height": 420,
+      "text": "## FM-DENIAL\n\nA revoked credential must not re-enter the tool body.\n\n**Результат / запись:**\nHTTP 401; protected tool not re-entered.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
     },
     {
-      "id": "case-FM-DENIAL",
+      "id": "e3d6155223069a67",
       "type": "text",
-      "x": 135,
-      "y": 415.0,
-      "width": 400,
-      "height": 115,
-      "color": "1",
-      "text": "### FM-DENIAL\nRevoked client -> protected tool\n\nA revoked credential must not re-enter the tool body.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 650,
+      "y": 70,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nРазрешённый follow-up после переавторизации\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Контроль из FM-RECOVERY, а не новый отдельный запуск: Tested head follow-up succeeded; baseline reported Connection closed.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#53d9b0"
     },
     {
-      "id": "case-OBS-03",
+      "id": "cfd3f5b8861255a8",
       "type": "text",
-      "x": 135,
-      "y": 540.0,
-      "width": 400,
-      "height": 115,
-      "color": "1",
-      "text": "### OBS-03\nPublic OAuth client -> revocation endpoint\n\nThe selected supported public-client revocation flow should be accepted.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 650,
+      "y": 410,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nВызов с отозванным токеном\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: HTTP 401; protected tool not re-entered.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/sse-feedback.json)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-OAUTH-STORAGE",
+      "id": "763e221e40a66d57",
       "type": "text",
-      "x": 1170,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "2",
-      "text": "## OAUTH-STORAGE\n2 matrix rows"
+      "x": 1740,
+      "y": 180,
+      "width": 510,
+      "height": 420,
+      "text": "## OBS-03\n\nThe selected supported public-client revocation flow should be accepted.\n\n**Результат / запись:**\nEarlier public-client revocation without client_secret returned invalid_request; confidential-client revocation worked.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
     },
     {
-      "id": "case-OBS-01",
+      "id": "b75367080ea8655f",
       "type": "text",
-      "x": 1530,
-      "y": 415.0,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### OBS-01\nShared OAuth contexts -> token storage\n\nIf a deployment requires serialized refresh, sharing storage must not be mistaken for a shared live lock.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 2370,
+      "y": 70,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nОтзыв токена public OAuth-клиента без client_secret\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Earlier public-client revocation without client_secret returned invalid_request; confidential-client revocation worked.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json#/observations/2)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md)",
+      "color": "#53d9b0"
     },
     {
-      "id": "case-OBS-02",
+      "id": "3bf7769d335615b7",
       "type": "text",
-      "x": 1530,
-      "y": 540.0,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### OBS-02\nToken pair -> expiry persistence\n\nIf atomic state is required, an interrupted save must not mix token generations.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 2370,
+      "y": 410,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nОтзыв с недействительными данными клиента\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-OS-ISOLATION",
-      "type": "text",
-      "x": 540,
-      "y": 980.0,
-      "width": 300,
-      "height": 125,
-      "color": "3",
-      "text": "## OS-ISOLATION\n1 matrix rows"
+      "id": "bb34bac75babd6f5",
+      "type": "group",
+      "x": -30,
+      "y": -15,
+      "width": 3370,
+      "height": 770,
+      "label": "AUTH"
     },
     {
-      "id": "case-OBS-04",
+      "id": "967c9d8c6ea44ee9",
       "type": "text",
-      "x": 135,
-      "y": 1015.0,
-      "width": 400,
-      "height": 115,
-      "color": "3",
-      "text": "### OBS-04\nOS identity -> token cache\n\nThe chosen owner-only deployment policy should exclude additional OS identities.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 20,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## OBS-01\n\nIf a deployment requires serialized refresh, sharing storage must not be mistaken for a shared live lock.\n\n**Результат / запись:**\nSeparate live OAuth contexts sharing storage did not serialize the first colliding refresh; one reauthorized, later cycles used different pairs.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
     },
     {
-      "id": "group-SSE",
+      "id": "bc88d17d44014711",
       "type": "text",
-      "x": 1170,
-      "y": 980.0,
-      "width": 300,
-      "height": 125,
-      "color": "4",
-      "text": "## SSE\n4 matrix rows"
+      "x": 650,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПоследовательное обновление токена одним контекстом\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
     },
     {
-      "id": "case-FM-ERROR",
+      "id": "a4ad1ed954e89815",
       "type": "text",
-      "x": 1530,
-      "y": 827.5,
-      "width": 455,
-      "height": 115,
-      "color": "4",
-      "text": "### FM-ERROR\nHTTP POST writer -> waiting RPC\n\nA rejected request should promptly notify its waiting RPC.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 650,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОдновременное обновление из разных контекстов\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Separate live OAuth contexts sharing storage did not serialize the first colliding refresh; one reauthorized, later cycles used different pairs.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json#/observations/0)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md)",
+      "color": "#ef83ae"
     },
     {
-      "id": "case-FM-DEADLINE",
+      "id": "604d5910f31c8411",
       "type": "text",
-      "x": 1530,
-      "y": 952.5,
-      "width": 455,
-      "height": 115,
-      "color": "4",
-      "text": "### FM-DEADLINE\nRequest lifetime -> explicit RPC deadline\n\nAn explicit deadline should bound the response wait.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 1740,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## OBS-02\n\nIf atomic state is required, an interrupted save must not mix token generations.\n\n**Результат / запись:**\nControlled process exit between token and expiry writes left new token pair with prior expiry; SQLite valid; explicit retry repaired test state.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
     },
     {
-      "id": "case-FM-RECOVERY",
+      "id": "4553807e29cadba4",
       "type": "text",
-      "x": 1530,
-      "y": 1077.5,
-      "width": 455,
-      "height": 115,
-      "color": "4",
-      "text": "### FM-RECOVERY\nReauthorized client -> existing connection\n\nThe selected follow-up should work after normal reauthorization.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 2370,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПолное сохранение пары токенов и срока действия\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
     },
     {
-      "id": "case-FM-LIVENESS",
+      "id": "b0954a8f582a24ca",
       "type": "text",
-      "x": 1530,
-      "y": 1202.5,
-      "width": 455,
-      "height": 115,
-      "color": "4",
-      "text": "### FM-LIVENESS\nOne pending call -> unrelated client / event loop\n\nOne pending operation should not block the selected independent work.\n\n[Source](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+      "x": 2370,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОстановка процесса между двумя записями\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Controlled process exit between token and expiry writes left new token pair with prior expiry; SQLite valid; explicit retry repaired test state.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json#/observations/1)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "89a2cd3737aba453",
+      "type": "group",
+      "x": -30,
+      "y": 825,
+      "width": 3370,
+      "height": 770,
+      "label": "OAUTH-STORAGE"
+    },
+    {
+      "id": "b23e5fa408d35f0a",
+      "type": "text",
+      "x": 20,
+      "y": 1860,
+      "width": 510,
+      "height": 420,
+      "text": "## OBS-04\n\nThe chosen owner-only deployment policy should exclude additional OS identities.\n\n**Результат / запись:**\nInherited Windows DACL granted extra modeled SIDs access contrary to the selected owner-only deployment policy.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "82dc5197e602f7ff",
+      "type": "text",
+      "x": 650,
+      "y": 1750,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nДоступ владельца к собственному кешу\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "be990f743d7468e7",
+      "type": "text",
+      "x": 650,
+      "y": 2090,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**АНАЛИЗ**\n\nПроверка доступа дополнительных OS SID\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Inherited Windows DACL granted extra modeled SIDs access contrary to the selected owner-only deployment policy.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json#/observations/3)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "4e5c4fbe089028df",
+      "type": "group",
+      "x": -30,
+      "y": 1665,
+      "width": 3370,
+      "height": 770,
+      "label": "OS-ISOLATION"
+    },
+    {
+      "id": "b0ab297f6e721bc6",
+      "type": "text",
+      "x": 20,
+      "y": 2700,
+      "width": 510,
+      "height": 420,
+      "text": "## FM-ERROR\n\nA rejected request should promptly notify its waiting RPC.\n\n**Результат / запись:**\nBase/release still pending at the two-second observation bound; tested PR head returned MCPError -32603 in about 0.016 seconds.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "aea8e6d3bda556c6",
+      "type": "text",
+      "x": 650,
+      "y": 2590,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nРазрешённый follow-up после переавторизации\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Контроль из FM-RECOVERY, а не новый отдельный запуск: Tested head follow-up succeeded; baseline reported Connection closed.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "1aa61590ff2d2de2",
+      "type": "text",
+      "x": 650,
+      "y": 2930,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nСервер отклонил RPC; клиент должен получить ошибку\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Base/release still pending at the two-second observation bound; tested PR head returned MCPError -32603 in about 0.016 seconds.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "298815c048b727f3",
+      "type": "text",
+      "x": 1740,
+      "y": 2700,
+      "width": 510,
+      "height": 420,
+      "text": "## FM-DEADLINE\n\nAn explicit deadline should bound the response wait.\n\n**Результат / запись:**\nBaseline ended with request timeout; PR head returned a transport-related error promptly.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "17930ccfd7be9b5e",
+      "type": "text",
+      "x": 2370,
+      "y": 2590,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nРазрешённый RPC завершается до deadline\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "009298850a2e06fe",
+      "type": "text",
+      "x": 2370,
+      "y": 2930,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОтклонённый RPC с deadline 0,5 секунды\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Baseline ended with request timeout; PR head returned a transport-related error promptly.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/sse-feedback.json)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "e79f51d41c875291",
+      "type": "text",
+      "x": 20,
+      "y": 3440,
+      "width": 510,
+      "height": 420,
+      "text": "## FM-RECOVERY\n\nThe selected follow-up should work after normal reauthorization.\n\n**Результат / запись:**\nTested head follow-up succeeded; baseline reported Connection closed.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "38b4ba6ee3a8e48e",
+      "type": "text",
+      "x": 650,
+      "y": 3330,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nПовторный вызов после обычной переавторизации\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Tested head follow-up succeeded; baseline reported Connection closed.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "6ebe1fe87f54c80e",
+      "type": "text",
+      "x": 650,
+      "y": 3670,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПовторный вызов без восстановления полномочий\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "852e09e46fd37a0d",
+      "type": "text",
+      "x": 1740,
+      "y": 3440,
+      "width": 510,
+      "height": 420,
+      "text": "## FM-LIVENESS\n\nOne pending operation should not block the selected independent work.\n\n**Результат / запись:**\nBoth controls completed in the bounded fixture.\n\n[Исходная строка](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json)"
+    },
+    {
+      "id": "89f99c87f005c1aa",
+      "type": "text",
+      "x": 2370,
+      "y": 3330,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nНезависимый запрос и heartbeat продолжают работу\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Both controls completed in the bounded fixture.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/liveness.json)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "aeb427b2277040d5",
+      "type": "text",
+      "x": 2370,
+      "y": 3670,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nСбой одного RPC не должен остановить остальные\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "0c0387295ff03cd7",
+      "type": "group",
+      "x": -30,
+      "y": 2505,
+      "width": 3370,
+      "height": 1510,
+      "label": "SSE"
     }
   ],
   "edges": [
     {
-      "id": "index-group-AUTH",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-AUTH",
-      "toSide": "top"
-    },
-    {
-      "id": "group-AUTH-case-FM-DENIAL",
-      "fromNode": "group-AUTH",
-      "fromSide": "left",
-      "toNode": "case-FM-DENIAL",
-      "toSide": "left"
-    },
-    {
-      "id": "group-AUTH-case-OBS-03",
-      "fromNode": "group-AUTH",
-      "fromSide": "left",
-      "toNode": "case-OBS-03",
-      "toSide": "left"
-    },
-    {
-      "id": "index-group-OAUTH-STORAGE",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-OAUTH-STORAGE",
-      "toSide": "top"
-    },
-    {
-      "id": "group-OAUTH-STORAGE-case-OBS-01",
-      "fromNode": "group-OAUTH-STORAGE",
+      "id": "01483585f8ce0be7",
+      "fromNode": "6ddc762ffa0fab15",
       "fromSide": "right",
-      "toNode": "case-OBS-01",
-      "toSide": "left"
+      "toNode": "e3d6155223069a67",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-OAUTH-STORAGE-case-OBS-02",
-      "fromNode": "group-OAUTH-STORAGE",
+      "id": "1447045b7192f6df",
+      "fromNode": "6ddc762ffa0fab15",
       "fromSide": "right",
-      "toNode": "case-OBS-02",
-      "toSide": "left"
+      "toNode": "cfd3f5b8861255a8",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     },
     {
-      "id": "index-group-OS-ISOLATION",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-OS-ISOLATION",
-      "toSide": "top"
-    },
-    {
-      "id": "group-OS-ISOLATION-case-OBS-04",
-      "fromNode": "group-OS-ISOLATION",
-      "fromSide": "left",
-      "toNode": "case-OBS-04",
-      "toSide": "left"
-    },
-    {
-      "id": "index-group-SSE",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-SSE",
-      "toSide": "top"
-    },
-    {
-      "id": "group-SSE-case-FM-ERROR",
-      "fromNode": "group-SSE",
+      "id": "e99091dba382af30",
+      "fromNode": "763e221e40a66d57",
       "fromSide": "right",
-      "toNode": "case-FM-ERROR",
-      "toSide": "left"
+      "toNode": "b75367080ea8655f",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-SSE-case-FM-DEADLINE",
-      "fromNode": "group-SSE",
+      "id": "19376dd96923d6b2",
+      "fromNode": "763e221e40a66d57",
       "fromSide": "right",
-      "toNode": "case-FM-DEADLINE",
-      "toSide": "left"
+      "toNode": "3bf7769d335615b7",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-SSE-case-FM-RECOVERY",
-      "fromNode": "group-SSE",
+      "id": "7152120dd1d9cd39",
+      "fromNode": "967c9d8c6ea44ee9",
       "fromSide": "right",
-      "toNode": "case-FM-RECOVERY",
-      "toSide": "left"
+      "toNode": "bc88d17d44014711",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-SSE-case-FM-LIVENESS",
-      "fromNode": "group-SSE",
+      "id": "d5c3b4a4ca27b5ef",
+      "fromNode": "967c9d8c6ea44ee9",
       "fromSide": "right",
-      "toNode": "case-FM-LIVENESS",
-      "toSide": "left"
+      "toNode": "a4ad1ed954e89815",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "4e9738ca4f246e29",
+      "fromNode": "604d5910f31c8411",
+      "fromSide": "right",
+      "toNode": "4553807e29cadba4",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "76066f1767cd11c4",
+      "fromNode": "604d5910f31c8411",
+      "fromSide": "right",
+      "toNode": "b0954a8f582a24ca",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "0ee84eea5e5b529f",
+      "fromNode": "b23e5fa408d35f0a",
+      "fromSide": "right",
+      "toNode": "82dc5197e602f7ff",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "624594db63450e8b",
+      "fromNode": "b23e5fa408d35f0a",
+      "fromSide": "right",
+      "toNode": "be990f743d7468e7",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "bd6d30b41da9f5a2",
+      "fromNode": "b0ab297f6e721bc6",
+      "fromSide": "right",
+      "toNode": "aea8e6d3bda556c6",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "4ee76083f192df61",
+      "fromNode": "b0ab297f6e721bc6",
+      "fromSide": "right",
+      "toNode": "1aa61590ff2d2de2",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "2d20f85ea530b3ea",
+      "fromNode": "298815c048b727f3",
+      "fromSide": "right",
+      "toNode": "17930ccfd7be9b5e",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "21f0ffa0083dc8d6",
+      "fromNode": "298815c048b727f3",
+      "fromSide": "right",
+      "toNode": "009298850a2e06fe",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "6b0c36c10ebacacc",
+      "fromNode": "e79f51d41c875291",
+      "fromSide": "right",
+      "toNode": "38b4ba6ee3a8e48e",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "3de455a505cce0fe",
+      "fromNode": "e79f51d41c875291",
+      "fromSide": "right",
+      "toNode": "6ebe1fe87f54c80e",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "0bcbfc4fb6099ee8",
+      "fromNode": "852e09e46fd37a0d",
+      "fromSide": "right",
+      "toNode": "89f99c87f005c1aa",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "b71c00c3ca49d53e",
+      "fromNode": "852e09e46fd37a0d",
+      "fromSide": "right",
+      "toNode": "aeb427b2277040d5",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     }
   ]
 }

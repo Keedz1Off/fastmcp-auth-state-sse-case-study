@@ -1,17 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "Keedz1Off/fastmcp-auth-state-sse-case-study",
   "source_commit": "96b8c5162703dcc3e8903469e1412cdcc2f5fb53",
   "title": "FastMCP",
   "kind": "matrix rows",
   "scope": "Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.",
-  "group_count": 4,
-  "node_count": 9,
-  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "view": "rule_scenarios",
+  "presentation_updated": "2026-12-05",
+  "repository_url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
   "groups": [
     {
       "id": "AUTH",
-      "color": "#60c9eb",
       "nodes": [
         {
           "id": "FM-DENIAL",
@@ -37,7 +37,47 @@
             ],
             "limits": "Owned synthetic credentials and local server; not a test of every production authorization policy.",
             "matrix": "matrices/AUTH.json"
-          }
+          },
+          "rule": "A revoked credential must not re-enter the tool body.",
+          "outcome": "HTTP 401; protected tool not re-entered.",
+          "limits": "Owned synthetic credentials and local server; not a test of every production authorization policy.",
+          "scenarios": [
+            {
+              "id": "FM-DENIAL-N",
+              "kind": "normal",
+              "label": "Разрешённый follow-up после переавторизации",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "source_row": "FM-RECOVERY",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "Контроль из FM-RECOVERY, а не новый отдельный запуск: Tested head follow-up succeeded; baseline reported Connection closed."
+            },
+            {
+              "id": "FM-DENIAL-X",
+              "kind": "negative",
+              "label": "Вызов с отозванным токеном",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/sse-feedback.json"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: HTTP 401; protected tool not re-entered."
+            }
+          ]
         },
         {
           "id": "OBS-03",
@@ -64,13 +104,43 @@
             ],
             "limits": "Distinct from later server-401 SSE error feedback; no auth bypass",
             "matrix": "matrices/AUTH.json"
-          }
+          },
+          "rule": "The selected supported public-client revocation flow should be accepted.",
+          "outcome": "Earlier public-client revocation without client_secret returned invalid_request; confidential-client revocation worked.",
+          "limits": "Distinct from later server-401 SSE error feedback; no auth bypass",
+          "scenarios": [
+            {
+              "id": "OBS-03-N",
+              "kind": "normal",
+              "label": "Отзыв токена public OAuth-клиента без client_secret",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json",
+                  "pointer": "/observations/2"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Earlier public-client revocation without client_secret returned invalid_request; confidential-client revocation worked."
+            },
+            {
+              "id": "OBS-03-X",
+              "kind": "negative",
+              "label": "Отзыв с недействительными данными клиента",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     },
     {
       "id": "OAUTH-STORAGE",
-      "color": "#76e5b6",
       "nodes": [
         {
           "id": "OBS-01",
@@ -97,7 +167,38 @@
             ],
             "limits": "Owned provider rotation policy; no exactly-once guarantee established",
             "matrix": "matrices/OAUTH-STORAGE.json"
-          }
+          },
+          "rule": "If a deployment requires serialized refresh, sharing storage must not be mistaken for a shared live lock.",
+          "outcome": "Separate live OAuth contexts sharing storage did not serialize the first colliding refresh; one reauthorized, later cycles used different pairs.",
+          "limits": "Owned provider rotation policy; no exactly-once guarantee established",
+          "scenarios": [
+            {
+              "id": "OBS-01-N",
+              "kind": "normal",
+              "label": "Последовательное обновление токена одним контекстом",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "OBS-01-X",
+              "kind": "negative",
+              "label": "Одновременное обновление из разных контекстов",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json",
+                  "pointer": "/observations/0"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Separate live OAuth contexts sharing storage did not serialize the first colliding refresh; one reauthorized, later cycles used different pairs."
+            }
+          ]
         },
         {
           "id": "OBS-02",
@@ -124,13 +225,43 @@
             ],
             "limits": "Historical controlled interruption, not proof of natural exploit or automatic recovery",
             "matrix": "matrices/OAUTH-STORAGE.json"
-          }
+          },
+          "rule": "If atomic state is required, an interrupted save must not mix token generations.",
+          "outcome": "Controlled process exit between token and expiry writes left new token pair with prior expiry; SQLite valid; explicit retry repaired test state.",
+          "limits": "Historical controlled interruption, not proof of natural exploit or automatic recovery",
+          "scenarios": [
+            {
+              "id": "OBS-02-N",
+              "kind": "normal",
+              "label": "Полное сохранение пары токенов и срока действия",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "OBS-02-X",
+              "kind": "negative",
+              "label": "Остановка процесса между двумя записями",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json",
+                  "pointer": "/observations/1"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Controlled process exit between token and expiry writes left new token pair with prior expiry; SQLite valid; explicit retry repaired test state."
+            }
+          ]
         }
       ]
     },
     {
       "id": "OS-ISOLATION",
-      "color": "#f0bc78",
       "nodes": [
         {
           "id": "OBS-04",
@@ -157,13 +288,43 @@
             ],
             "limits": "No real second-user process, key-access or plaintext disclosure established",
             "matrix": "matrices/OS-ISOLATION.json"
-          }
+          },
+          "rule": "The chosen owner-only deployment policy should exclude additional OS identities.",
+          "outcome": "Inherited Windows DACL granted extra modeled SIDs access contrary to the selected owner-only deployment policy.",
+          "limits": "No real second-user process, key-access or plaintext disclosure established",
+          "scenarios": [
+            {
+              "id": "OBS-04-N",
+              "kind": "normal",
+              "label": "Доступ владельца к собственному кешу",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "OBS-04-X",
+              "kind": "negative",
+              "label": "Проверка доступа дополнительных OS SID",
+              "state": "source_review",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/observations.json",
+                  "pointer": "/observations/3"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/CASE-STUDY.md"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Inherited Windows DACL granted extra modeled SIDs access contrary to the selected owner-only deployment policy."
+            }
+          ]
         }
       ]
     },
     {
       "id": "SSE",
-      "color": "#bba5f4",
       "nodes": [
         {
           "id": "FM-ERROR",
@@ -189,7 +350,47 @@
             ],
             "limits": "Head 66a9285 versus base a4f4ccd; not an infinite-wait proof, entire-PR certification or shipped-release claim.",
             "matrix": "matrices/SSE.json"
-          }
+          },
+          "rule": "A rejected request should promptly notify its waiting RPC.",
+          "outcome": "Base/release still pending at the two-second observation bound; tested PR head returned MCPError -32603 in about 0.016 seconds.",
+          "limits": "Head 66a9285 versus base a4f4ccd; not an infinite-wait proof, entire-PR certification or shipped-release claim.",
+          "scenarios": [
+            {
+              "id": "FM-ERROR-N",
+              "kind": "normal",
+              "label": "Разрешённый follow-up после переавторизации",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "source_row": "FM-RECOVERY",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "Контроль из FM-RECOVERY, а не новый отдельный запуск: Tested head follow-up succeeded; baseline reported Connection closed."
+            },
+            {
+              "id": "FM-ERROR-X",
+              "kind": "negative",
+              "label": "Сервер отклонил RPC; клиент должен получить ошибку",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Base/release still pending at the two-second observation bound; tested PR head returned MCPError -32603 in about 0.016 seconds."
+            }
+          ]
         },
         {
           "id": "FM-DEADLINE",
@@ -215,7 +416,37 @@
             ],
             "limits": "A timeout bounds waiting but does not repair error propagation.",
             "matrix": "matrices/SSE.json"
-          }
+          },
+          "rule": "An explicit deadline should bound the response wait.",
+          "outcome": "Baseline ended with request timeout; PR head returned a transport-related error promptly.",
+          "limits": "A timeout bounds waiting but does not repair error propagation.",
+          "scenarios": [
+            {
+              "id": "FM-DEADLINE-N",
+              "kind": "normal",
+              "label": "Разрешённый RPC завершается до deadline",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "FM-DEADLINE-X",
+              "kind": "negative",
+              "label": "Отклонённый RPC с deadline 0,5 секунды",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/sse-feedback.json"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Baseline ended with request timeout; PR head returned a transport-related error promptly."
+            }
+          ]
         },
         {
           "id": "FM-RECOVERY",
@@ -241,7 +472,37 @@
             ],
             "limits": "Harness cancellation precedes baseline recovery; it is not isolated evidence about 401 alone.",
             "matrix": "matrices/SSE.json"
-          }
+          },
+          "rule": "The selected follow-up should work after normal reauthorization.",
+          "outcome": "Tested head follow-up succeeded; baseline reported Connection closed.",
+          "limits": "Harness cancellation precedes baseline recovery; it is not isolated evidence about 401 alone.",
+          "scenarios": [
+            {
+              "id": "FM-RECOVERY-N",
+              "kind": "normal",
+              "label": "Повторный вызов после обычной переавторизации",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/PR-3278-VERIFICATION.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/pr3278-verification.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Tested head follow-up succeeded; baseline reported Connection closed."
+            },
+            {
+              "id": "FM-RECOVERY-X",
+              "kind": "negative",
+              "label": "Повторный вызов без восстановления полномочий",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         },
         {
           "id": "FM-LIVENESS",
@@ -264,9 +525,39 @@
             ],
             "limits": "One failing operation at a time; no load, exhaustion or consumer-runtime test.",
             "matrix": "matrices/SSE.json"
-          }
+          },
+          "rule": "One pending operation should not block the selected independent work.",
+          "outcome": "Both controls completed in the bounded fixture.",
+          "limits": "One failing operation at a time; no load, exhaustion or consumer-runtime test.",
+          "scenarios": [
+            {
+              "id": "FM-LIVENESS-N",
+              "kind": "normal",
+              "label": "Независимый запрос и heartbeat продолжают работу",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/291534dd73ebc992db23b9e1834dc9ed151c3246/evidence/liveness.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Both controls completed in the bounded fixture."
+            },
+            {
+              "id": "FM-LIVENESS-X",
+              "kind": "negative",
+              "label": "Сбой одного RPC не должен остановить остальные",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "catalog_sha256": "808a0e01cc2eeaa430c08267bf2ea220902ed49cd549bd0ea1c9b7caadc8b130",
+  "rule_count": 9,
+  "scenario_view_count": 18
 }
