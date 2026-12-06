@@ -1,184 +1,457 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3080" height="1690" viewBox="0 0 3080 1690" role="img"><title>Boundary rules and normal/negative scenarios</title>
-<rect x="0" y="0" width="3080" height="1690" rx="18" fill="#081321"/>
-<text x="45" y="66" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="38" font-weight="700" fill="#edf4ff">FastMCP / Правила и сценарии</text>
-<text x="45" y="109" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#edf4ff">4 раздела · 9 правил · 18 веток представления (не число выполненных тестов)</text>
-<circle cx="58" cy="149" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="80" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Обычный сценарий</text>
-<circle cx="430" cy="149" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="450" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Отрицательный сценарий</text>
-<text x="950" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#a8bbce">Пунктир = ПЛАН. Результат — отдельная подпись.</text>
-<rect x="40" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="64" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTH</text>
-<text x="64" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A revoked credential must not re-enter the tool body.</text>
-<circle cx="96" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="66" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-DENIAL</text>
-<text x="66" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">HTTP 401; protected tool not</text>
-<text x="66" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">re-entered.</text>
-<path d="M120 440 L390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
-<circle cx="390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
-<text x="415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый follow-up после переавторизации</text>
-<text x="415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M120 440 L390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
-<text x="415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Вызов с отозванным токеном</text>
-<text x="415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="1040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="1064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTH</text>
-<text x="1064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The selected supported public-client revocation flow should be accepted.</text>
-<circle cx="1096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="1066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-03</text>
-<text x="1066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Earlier public-client</text>
-<text x="1066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">revocation without</text>
-<text x="1066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">client_secret returne…</text>
-<path d="M1120 440 L1390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
-<circle cx="1390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="1415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
-<text x="1415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отзыв токена public OAuth-клиента без</text>
-<text x="1415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">client_secret</text>
-<text x="1415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M1120 440 L1390 530" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="1390" cy="530" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
-<text x="1415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="1415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отзыв с недействительными данными клиента</text>
-<text x="1415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="2040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="2064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OAUTH-STORAGE</text>
-<text x="2064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">If a deployment requires serialized refresh, sharing storage must not be</text>
-<text x="2064" y="321" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">mistaken for a shared live lock.</text>
-<circle cx="2096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="2066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-01</text>
-<text x="2066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Separate live OAuth contexts</text>
-<text x="2066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">sharing storage did not</text>
-<text x="2066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">serialize the first collidin…</text>
-<path d="M2120 440 L2390 397" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="2390" cy="397" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
-<text x="2415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="2415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Последовательное обновление токена одним</text>
-<text x="2415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">контекстом</text>
-<text x="2415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M2120 440 L2390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="2390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="2415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
-<text x="2415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Одновременное обновление из разных</text>
-<text x="2415" y="590" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">контекстов</text>
-<text x="2415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="40" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="64" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OAUTH-STORAGE</text>
-<text x="64" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">If atomic state is required, an interrupted save must not mix token</text>
-<text x="64" y="761" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">generations.</text>
-<circle cx="96" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="66" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-02</text>
-<text x="66" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Controlled process exit</text>
-<text x="66" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">between token and expiry</text>
-<text x="66" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">writes left new token pai…</text>
-<path d="M120 880 L390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
-<text x="415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Полное сохранение пары токенов и срока</text>
-<text x="415" y="897" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">действия</text>
-<text x="415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M120 880 L390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
-<text x="415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Остановка процесса между двумя записями</text>
-<text x="415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="1040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="1064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">OS-ISOLATION</text>
-<text x="1064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The chosen owner-only deployment policy should exclude additional OS</text>
-<text x="1064" y="761" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">identities.</text>
-<circle cx="1096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="1066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">OBS-04</text>
-<text x="1066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Inherited Windows DACL granted</text>
-<text x="1066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">extra modeled SIDs access</text>
-<text x="1066" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">contrary to the selecte…</text>
-<path d="M1120 880 L1390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="1390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
-<text x="1415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="1415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Доступ владельца к собственному кешу</text>
-<text x="1415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M1120 880 L1390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="1390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="1415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">АНАЛИЗ</text>
-<text x="1415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Проверка доступа дополнительных OS SID</text>
-<text x="1415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="2040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="2064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
-<text x="2064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A rejected request should promptly notify its waiting RPC.</text>
-<circle cx="2096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="2066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-ERROR</text>
-<text x="2066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Base/release still pending at</text>
-<text x="2066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">the two-second observation</text>
-<text x="2066" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">bound; tested PR head returne…</text>
-<path d="M2120 880 L2390 837" fill="none" stroke="#53d9b0" stroke-width="2"/>
-<circle cx="2390" cy="837" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="2415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
-<text x="2415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый follow-up после переавторизации</text>
-<text x="2415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M2120 880 L2390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="2390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="2415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
-<text x="2415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Сервер отклонил RPC; клиент должен получить</text>
-<text x="2415" y="1030" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">ошибку</text>
-<text x="2415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="40" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="64" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
-<text x="64" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">An explicit deadline should bound the response wait.</text>
-<circle cx="96" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="66" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-DEADLINE</text>
-<text x="66" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Baseline ended with request</text>
-<text x="66" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">timeout; PR head returned a</text>
-<text x="66" y="1479" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">transport-related erro…</text>
-<path d="M120 1320 L390 1277" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="390" cy="1277" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
-<text x="415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённый RPC завершается до deadline</text>
-<text x="415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M120 1320 L390 1410" fill="none" stroke="#ef83ae" stroke-width="2"/>
-<circle cx="390" cy="1410" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
-<text x="415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
-<text x="415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отклонённый RPC с deadline 0,5 секунды</text>
-<text x="415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="1040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="1064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
-<text x="1064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The selected follow-up should work after normal reauthorization.</text>
-<circle cx="1096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="1066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-RECOVERY</text>
-<text x="1066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Tested head follow-up</text>
-<text x="1066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">succeeded; baseline reported</text>
-<text x="1066" y="1479" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Connection closed.</text>
-<path d="M1120 1320 L1390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
-<circle cx="1390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="1415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
-<text x="1415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторный вызов после обычной</text>
-<text x="1415" y="1337" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">переавторизации</text>
-<text x="1415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M1120 1320 L1390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="1390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
-<text x="1415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="1415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторный вызов без восстановления</text>
-<text x="1415" y="1470" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">полномочий</text>
-<text x="1415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<rect x="2040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
-<text x="2064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">SSE</text>
-<text x="2064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">One pending operation should not block the selected independent work.</text>
-<circle cx="2096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
-<text x="2066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">FM-LIVENESS</text>
-<text x="2066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Both controls completed in the</text>
-<text x="2066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">bounded fixture.</text>
-<path d="M2120 1320 L2390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
-<circle cx="2390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
-<text x="2415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
-<text x="2415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Независимый запрос и heartbeat продолжают</text>
-<text x="2415" y="1337" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">работу</text>
-<text x="2415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
-<path d="M2120 1320 L2390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
-<circle cx="2390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
-<text x="2415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
-<text x="2415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Сбой одного RPC не должен остановить</text>
-<text x="2415" y="1470" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">остальные</text>
-<text x="2415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
-<text x="45" y="1623" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Зелёный / розовый = тип сценария. Цвет не означает PASS / FAIL. Исторические результаты не запускались заново.</text>
-<text x="45" y="1659" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#a8bbce">Полный текст, источники и ограничения: GRAPH.md · Перемещаемые узлы: Obsidian Canvas.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="2780" height="1660" viewBox="0 0 2780 1660" role="img"><title>Boundary graph: rules and scenarios</title>
+<rect width="2780" height="1660" fill="#07111f"/>
+<circle cx="40" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1190" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1310" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1430" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1550" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<text x="65" y="80" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#edf4ff">FASTMCP / BOUNDARY GRAPH</text>
+<text x="65" y="125" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="25" font-weight="400" fill="#9eafc5">4 sections · 9 rule entries · 18 scenario branches</text>
+<circle cx="2060" cy="177" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+<text x="2082" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Normal scenario</text>
+<circle cx="2350" cy="177" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+<text x="2372" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Negative scenario</text>
+<path d="M170 410 L1070 433" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M170 410 L1070 433" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M1970 404 L210 809" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M1970 404 L210 809" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M2010 848 L170 1234" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M2010 848 L170 1234" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M170 1234 L1070 1236" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M170 1234 L1070 1236" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M1070 1236 L1970 1270" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M1070 1236 L1970 1270" fill="none" stroke="#263b54" stroke-width="2"/>
+<g><title>NORMAL / RECORDED: Allowed follow-up after reauthorization</title>
+<path d="M170 410 L265 275" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="265" cy="275" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="265" cy="275" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / RECORDED: Call with a revoked token</title>
+<path d="M170 410 L305 555" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="305" cy="555" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="305" cy="555" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>A revoked credential must not re-enter the tool body. | HTTP 401; protected tool not re-entered.</title>
+<circle cx="170" cy="410" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="170" cy="410" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="170" cy="410" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="215" y="407" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FM-DENIAL</text>
+<text x="215" y="439" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">AUTH · A revoked credential must not re-enter the tool…</text>
+</a>
+<g><title>NORMAL / RECORDED: Public OAuth client revocation without client_secret</title>
+<path d="M1070 433 L1165 298" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1165" cy="298" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1165" cy="298" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PLANNED: Revocation with invalid client credentials</title>
+<path d="M1070 433 L1205 578" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="1205" cy="578" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1205" cy="578" r="6" fill="#07111f" stroke="#ef83ae" stroke-width="2"/>
+<text x="1223" y="584" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>The selected supported public-client revocation flow should be accepted. | Earlier public-client revocation without client_secret returned invalid_request; confidential-client revocation worked.</title>
+<circle cx="1070" cy="433" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1070" cy="433" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="1070" cy="433" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="1115" y="430" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">OBS-03</text>
+<text x="1115" y="462" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">AUTH · The selected supported public-client revocation…</text>
+</a>
+<g><title>NORMAL / PLANNED: Sequential token refresh in one context</title>
+<path d="M1970 404 L2065 269" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="2065" cy="269" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2065" cy="269" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="2083" y="275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / RECORDED: Concurrent refresh across contexts</title>
+<path d="M1970 404 L2105 549" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2105" cy="549" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2105" cy="549" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>If a deployment requires serialized refresh, sharing storage must not be mistaken for a shared live lock. | Separate live OAuth contexts sharing storage did not serialize the first colliding refresh; one reauthorized, later cycles used different pairs.</title>
+<circle cx="1970" cy="404" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1970" cy="404" r="27" fill="#0e2031" stroke="#ab96ee" stroke-width="3"/>
+<circle cx="1970" cy="404" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="2015" y="401" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">OBS-01</text>
+<text x="2015" y="433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">OAUTH-STORAGE · If a deployment requires serialized ref…</text>
+</a>
+<g><title>NORMAL / PLANNED: Complete save of token pair and expiry</title>
+<path d="M210 809 L305 674" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="305" cy="674" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="305" cy="674" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="323" y="680" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / RECORDED: Process stops between two writes</title>
+<path d="M210 809 L345 954" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="345" cy="954" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="345" cy="954" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>If atomic state is required, an interrupted save must not mix token generations. | Controlled process exit between token and expiry writes left new token pair with prior expiry; SQLite valid; explicit retry repaired test state.</title>
+<circle cx="210" cy="809" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="210" cy="809" r="27" fill="#0e2031" stroke="#ab96ee" stroke-width="3"/>
+<circle cx="210" cy="809" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="255" y="806" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">OBS-02</text>
+<text x="255" y="838" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">OAUTH-STORAGE · If atomic state is required, an interru…</text>
+</a>
+<g><title>NORMAL / PLANNED: Owner accesses their own cache</title>
+<path d="M1110 841 L1205 706" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="1205" cy="706" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1205" cy="706" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="1223" y="712" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / SOURCE REVIEW: Check access for additional OS SIDs</title>
+<path d="M1110 841 L1245 986" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1245" cy="986" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1245" cy="986" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>The chosen owner-only deployment policy should exclude additional OS identities. | Inherited Windows DACL granted extra modeled SIDs access contrary to the selected owner-only deployment policy.</title>
+<circle cx="1110" cy="841" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1110" cy="841" r="27" fill="#0e2031" stroke="#75c6a1" stroke-width="3"/>
+<circle cx="1110" cy="841" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="1155" y="838" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">OBS-04</text>
+<text x="1155" y="870" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">OS-ISOLATION · The chosen owner-only deployment policy…</text>
+</a>
+<g><title>NORMAL / RECORDED: Allowed follow-up after reauthorization</title>
+<path d="M2010 848 L2105 713" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2105" cy="713" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2105" cy="713" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / RECORDED: Server rejects RPC; client must receive an error</title>
+<path d="M2010 848 L2145 993" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2145" cy="993" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2145" cy="993" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>A rejected request should promptly notify its waiting RPC. | Base/release still pending at the two-second observation bound; tested PR head returned MCPError -32603 in about 0.016 seconds.</title>
+<circle cx="2010" cy="848" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="2010" cy="848" r="27" fill="#0e2031" stroke="#e7b66b" stroke-width="3"/>
+<circle cx="2010" cy="848" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="2055" y="845" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FM-ERROR</text>
+<text x="2055" y="877" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">SSE · A rejected request should promptly notify its wai…</text>
+</a>
+<g><title>NORMAL / PLANNED: Allowed RPC completes before deadline</title>
+<path d="M170 1234 L265 1099" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="265" cy="1099" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="265" cy="1099" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="283" y="1105" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / RECORDED: Rejected RPC with a 0.5-second deadline</title>
+<path d="M170 1234 L305 1379" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="305" cy="1379" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="305" cy="1379" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>An explicit deadline should bound the response wait. | Baseline ended with request timeout; PR head returned a transport-related error promptly.</title>
+<circle cx="170" cy="1234" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="170" cy="1234" r="27" fill="#0e2031" stroke="#e7b66b" stroke-width="3"/>
+<circle cx="170" cy="1234" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="215" y="1231" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FM-DEADLINE</text>
+<text x="215" y="1263" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">SSE · An explicit deadline should bound the response wa…</text>
+</a>
+<g><title>NORMAL / RECORDED: Retry after normal reauthorization</title>
+<path d="M1070 1236 L1165 1101" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1165" cy="1101" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1165" cy="1101" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PLANNED: Retry without restored authorization</title>
+<path d="M1070 1236 L1205 1381" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="1205" cy="1381" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1205" cy="1381" r="6" fill="#07111f" stroke="#ef83ae" stroke-width="2"/>
+<text x="1223" y="1387" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>The selected follow-up should work after normal reauthorization. | Tested head follow-up succeeded; baseline reported Connection closed.</title>
+<circle cx="1070" cy="1236" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1070" cy="1236" r="27" fill="#0e2031" stroke="#e7b66b" stroke-width="3"/>
+<circle cx="1070" cy="1236" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="1115" y="1233" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FM-RECOVERY</text>
+<text x="1115" y="1265" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">SSE · The selected follow-up should work after normal r…</text>
+</a>
+<g><title>NORMAL / RECORDED: Independent request and heartbeat keep running</title>
+<path d="M1970 1270 L2065 1135" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2065" cy="1135" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2065" cy="1135" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PLANNED: One RPC failure must not stop other requests</title>
+<path d="M1970 1270 L2105 1415" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="2105" cy="1415" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2105" cy="1415" r="6" fill="#07111f" stroke="#ef83ae" stroke-width="2"/>
+<text x="2123" y="1421" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<a href="https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/96b8c5162703dcc3e8903469e1412cdcc2f5fb53/matrices/boundaries.json"><title>One pending operation should not block the selected independent work. | Both controls completed in the bounded fixture.</title>
+<circle cx="1970" cy="1270" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1970" cy="1270" r="27" fill="#0e2031" stroke="#e7b66b" stroke-width="3"/>
+<circle cx="1970" cy="1270" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="2015" y="1267" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FM-LIVENESS</text>
+<text x="2015" y="1299" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">SSE · One pending operation should not block the select…</text>
+</a>
+<text x="65" y="1596" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#9eafc5">Colors describe scenario kind, not pass/fail. Dashed branches are planned, not confirmed executions.</text>
+<text x="65" y="1633" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#9eafc5">Recorded outcomes and sources: matrix catalog · Editable layout: Obsidian Canvas.</text>
 </svg>

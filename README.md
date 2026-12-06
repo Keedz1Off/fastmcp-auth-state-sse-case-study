@@ -26,15 +26,13 @@ FastMCP connects applications to MCP tools. We tested a protected call over an o
 
 ## Boundary graph
 
-![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+![Boundary graph](docs/assets/boundary-matrix-graph.png)
 
-Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
+Large nodes are rules; small dots are scenarios. Green = normal, pink = negative. Dashed = planned. Colors are not pass/fail.
 
-Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
+[Legend](GRAPH.md) · [Download ZIP](docs/assets/boundary-matrix-graph.zip?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg) · [Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true)
 
-Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
-
-Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
+Layout inspired by [Sera5imSec](https://github.com/Sera5imSec).
 
 ## Boundaries, tests and evidence
 
@@ -147,13 +145,3 @@ Read the summary and flow, then choose a JSON matrix above. Expand **Technical d
 FastMCP 4359485; selected MCP SDK environments and PR #3278 base/head. Independent, AI-assisted work. [File inventory](package-manifest.json).
 
 </details>
-
-<!-- scenario-graph-guide -->
-## Как читать обновлённый граф
-
-Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
-
-[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
-
-The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
-<!-- /scenario-graph-guide -->
